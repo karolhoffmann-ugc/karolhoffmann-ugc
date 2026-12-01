@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karol Hoffmann · Criadora UGC</title>
+<meta name="description" content="Portfólio UGC da Karol Hoffmann: vídeos reais de beleza, maternidade, casa e moda. Roteiro, gravação e edição.">
+<meta property="og:title" content="Karol Hoffmann · Criadora UGC">
+<meta property="og:description" content="Gravado entre uma soneca e outra. Vídeos reais de beleza, maternidade, casa e moda.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://karolhoffmann-ugc.github.io/">
+<meta property="og:image" content="https://karolhoffmann-ugc.github.io/assets/og.jpg">
+<meta name="theme-color" content="#FBF7EF">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap">
+<style>
+:root{--brown:#5A3E2B;--butter:#F6E7B0;--blue:#CFE3EE;--cream:#FBF7EF;--ink:#2F5F7D;--line:#E3CF8F}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--brown);font:400 16px/1.55 'DM Sans',system-ui,sans-serif;-webkit-text-size-adjust:100%}
+img,video{display:block;max-width:100%}
+a{color:var(--brown)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:44px 0}
+.stripes{height:6px;background:repeating-linear-gradient(90deg,var(--butter) 0 16px,var(--blue) 16px 32px)}
+.t{display:flex;align-items:center;gap:10px;font:700 12px/1 'DM Sans',sans-serif;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+.t::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--brown);flex:none}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;margin:0;color:var(--brown)}
+h1{font-size:clamp(38px,6vw,60px);line-height:1.03;margin:6px 0 20px}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;margin-bottom:12px}
+h3{font-size:21px;line-height:1.2;margin-bottom:12px}
+p{margin:0}
+.note{font:600 22px/1.15 'Caveat',cursive;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font:700 15px/1 'DM Sans',sans-serif;text-decoration:none;border:2px solid var(--brown);cursor:pointer;background:transparent;color:var(--brown)}
+.btn.fill{background:var(--brown);color:var(--cream)}
+.tape{position:absolute;width:64px;height:20px;opacity:.92;background:repeating-linear-gradient(90deg,var(--butter) 0 6px,var(--blue) 6px 12px);z-index:2}
+.scroll{display:flex;gap:14px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+.scroll>*{scroll-snap-align:start}
+.only-mobile{display:block}
+/* header */
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:16px;padding-bottom:16px}
+header{border-bottom:1px solid #EADFC8}
+.brand b{display:block;font:600 19px/1 'Fraunces',serif}
+.brand span{font-size:12px}
+/* hero */
+.hero-grid{display:grid;gap:28px}
+.chat{display:flex;flex-direction:column;gap:8px}
+.bub{max-width:82%;padding:12px 16px;border-radius:20px;font-size:15px;line-height:1.45}
+.bub.m{align-self:flex-end;background:var(--blue);border-bottom-right-radius:6px}
+.bub.k{align-self:flex-start;background:var(--butter);border-bottom-left-radius:6px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.stat{border:2px solid var(--brown);border-radius:16px;padding:14px 10px}
+.stat b{display:block;font:600 26px/1 'Fraunces',serif}
+.stat span{display:block;font-size:12px;line-height:1.3;margin-top:6px}
+.marquee{background:var(--brown);color:var(--cream);padding:14px 0;overflow:hidden;font:600 15px/1 'DM Sans',sans-serif}
+.mq{display:flex;gap:28px;white-space:nowrap;width:max-content;animation:mq 26s linear infinite}
+.mq span{padding-right:28px}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.mq{animation:none}}
+/* brands */
+.logos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:20px}
+.logo{height:76px;border-radius:16px;display:flex;align-items:center;justify-content:center;padding:10px 12px;box-shadow:0 2px 8px rgba(90,62,43,.12)}
+.logo img{max-width:100%;object-fit:contain}
+.polas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}
+.pola{position:relative;background:#fff;padding:8px 8px 12px;border-radius:6px;box-shadow:0 3px 10px rgba(90,62,43,.16)}
+.pola img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px}
+.pola .cap{font:600 22px/1 'Caveat',cursive;text-align:center;margin-top:8px}
+.pola .tape{top:-9px;left:50%;margin-left:-32px;transform:rotate(-4deg)}
+/* videos */
+.tabs{display:flex;gap:8px;overflow-x:auto;margin:18px 0 6px;padding-bottom:4px}
+.tabs a{flex:none;min-height:44px;padding:0 16px;font-size:14px;background:var(--blue);border-color:var(--blue)}
+.tabs a:first-child{background:var(--brown);border-color:var(--brown);color:var(--cream)}
+.grp{margin-top:26px;scroll-margin-top:16px}
+.card{flex:none;width:156px}
+.card video,.card .ph{width:156px;aspect-ratio:9/16;height:auto;object-fit:cover;border-radius:16px;background:var(--blue)}
+.card b{display:block;font-size:14px;margin-top:8px}
+.card span{display:block;font-size:13px;line-height:1.35}
+/* anatomy */
+.anat{background:var(--blue)}
+.frames .fr{flex:none;width:150px;position:relative;padding-top:10px}
+.fr img{width:150px;aspect-ratio:9/16;object-fit:cover;border-radius:14px;border:4px solid var(--cream)}
+.fr .tape{top:0;left:43px}
+.tempo{display:inline-block;background:var(--brown);color:var(--cream);border-radius:999px;padding:5px 10px;font-size:12px;font-weight:700;margin-top:10px}
+.fr .note{font-size:20px;margin-top:6px}
+.timeline{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin-top:22px;font-size:11px;font-weight:700;text-align:center}
+.timeline div{border-radius:8px;padding:10px 2px;background:var(--cream)}
+.timeline div:nth-child(1){background:var(--brown);color:var(--cream)}
+.timeline div:nth-child(3),.timeline div:nth-child(5){background:var(--butter)}
+.full{display:flex;flex-direction:column;align-items:center;margin-top:26px}
+.full video{width:230px;aspect-ratio:9/16;object-fit:cover;border-radius:18px;border:4px solid var(--cream);background:var(--brown)}
+/* agenda */
+.steps{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-direction:column;gap:16px}
+.steps li{display:flex;gap:14px}
+.steps .n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--butter);display:flex;align-items:center;justify-content:center;font-weight:700}
+.steps li:nth-child(even) .n{background:var(--blue)}
+.steps small{display:block;font-size:14px;line-height:1.45}
+.box{background:var(--butter);border-radius:18px;padding:20px}
+.box h3{font-size:20px}
+.chk{display:flex;gap:10px;align-items:center;margin-bottom:8px;font-size:15px}
+.chk svg{flex:none}
+.extras{font-size:14px;line-height:1.5;margin-top:16px;display:flex;flex-direction:column;gap:6px}
+/* builder */
+.builder{background:var(--cream);border:2px solid var(--brown);border-radius:22px;padding:22px 18px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--brown);background:var(--cream);color:var(--brown);font:500 14px/1 'DM Sans',sans-serif;cursor:pointer}
+.opt[aria-pressed="true"]{background:var(--brown);color:var(--cream);font-weight:700}
+.opt[aria-pressed="true"]::before{content:"✓ "}
+.step{margin-top:20px}
+.step>b{display:block;font-size:15px;margin-bottom:10px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row b{text-align:right}
+/* numbers */
+.nums{background:var(--butter)}
+.big{background:var(--cream);border-radius:18px;padding:22px}
+.big b{display:block;font:600 52px/1 'Fraunces',serif}
+.ngrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
+.ngrid div{background:var(--cream);border-radius:14px;padding:16px}
+.ngrid b{display:block;font:600 26px/1 'Fraunces',serif}
+.ngrid span{display:block;font-size:13px;margin-top:6px}
+/* trip */
+.dest{border:2px solid var(--blue);border-radius:18px;overflow:hidden}
+.dest .in{padding:16px 18px 18px}
+.chip{display:inline-block;background:var(--blue);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:700}
+.dest h3{font-size:24px;margin:10px 0 2px}
+.dests{display:grid;gap:12px;margin-top:20px}
+/* contact */
+.contact{background:var(--brown);color:var(--cream)}
+.contact h2,.contact .t,.contact a{color:var(--cream)}
+.contact .t::before{background:var(--cream)}
+.contact .btn{border-color:var(--cream);color:var(--cream)}
+.contact .btn.fill{background:var(--butter);border-color:var(--butter);color:var(--brown)}
+.mail{display:flex;gap:8px}
+.mail input{flex:1;min-width:0;min-height:48px;border-radius:999px;border:2px solid var(--cream);background:transparent;color:var(--cream);padding:0 16px;font:500 14px/1 'DM Sans',sans-serif}
+.mail button{flex:none;min-height:48px;padding:0 16px;border-radius:999px;border:none;background:var(--blue);color:var(--brown);font:700 14px/1 'DM Sans',sans-serif;cursor:pointer}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:28px;font-size:12px;flex-wrap:wrap}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* desktop */
+@media (min-width:860px){
+  section{padding:72px 0}
+  .only-mobile{display:none}
+  .hero-grid{grid-template-columns:1.1fr .9fr;align-items:start;gap:56px}
+  .hero-side{position:sticky;top:24px}
+  .stats{grid-template-columns:1fr;gap:10px}
+  .stat{padding:20px}
+  .stat b{font-size:38px}
+  .stat span{font-size:14px}
+  .logos{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+  .logo{height:92px}
+  .polas{grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
+  .grp .scroll{flex-wrap:wrap;overflow:visible;gap:20px}
+  .card,.card video,.card .ph{width:200px}
+  .frames{flex-wrap:nowrap;overflow:visible;justify-content:space-between}
+  .frames .fr{width:18.5%}
+  .fr img{width:100%}
+  .fr .tape{left:50%;margin-left:-32px}
+  .anat-grid{display:grid;grid-template-columns:1fr 280px;gap:40px;align-items:start}
+  .full{margin-top:0}
+  .full video{width:260px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .ngrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .nums-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .dests{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .contact .wrap{max-width:720px;text-align:center}
+  .contact .t{justify-content:center}
+  .contact .actions{max-width:460px;margin:22px auto 0}
+  .contact .links{justify-content:center}
+}
+</style>
+</head>
+<body>
+<div class="stripes"></div>
+<header id="topo"><div class="wrap">
+  <div class="brand"><b>Karol Hoffmann</b><span>Criadora UGC · São José, SC</span></div>
+  <a class="btn fill" href="#contato" style="min-height:44px;padding:0 16px;font-size:14px">Contato</a>
+</div></header>
+
+<section><div class="wrap hero-grid">
+  <div>
+    <div class="t">7h00 · Bom dia</div>
+    <h1>Gravado entre uma soneca e outra.</h1>
+    <div class="chat">
+      <div class="bub m">Quem é a Karol?</div>
+      <div class="bub k">Mãe, criadora UGC e editora dos meus próprios vídeos. Moro em São José, SC, e gravo onde a vida acontece: na cozinha, na lavanderia, no parque.</div>
+      <div class="bub m">E que vídeos você faz?</div>
+      <div class="bub k">Rotina real: beleza, infantil, casa e moda. Do jeito que eu contaria para uma amiga.</div>
+      <div class="bub m">Você edita também?</div>
+      <div class="bub k">Roteiro, gravação e edição, tudo comigo. Sua marca recebe o vídeo pronto para usar.</div>
+      <div class="bub m">E com criança em casa, dá tempo?</div>
+      <div class="bub k">Dá. Meu melhor horário de gravação se chama soneca.</div>
+    </div>
+    <div class="cta">
+      <a class="btn fill" href="#videos">Ver meus vídeos ↓</a>
+      <a class="btn" target="_blank" rel="noopener" href="https://wa.me/5548991577774?text=Oi%20Karol!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20uma%20parceria.">Chamar no WhatsApp</a>
+    </div>
+  </div>
+  <div class="hero-side stats">
+    <div class="stat"><b>13</b><span>marcas com quem já criei</span></div>
+    <div class="stat"><b>2,5 mil</b><span>pessoas alcançadas em 30 dias</span></div>
+    <div class="stat"><b>241</b><span>comentários em 30 dias</span></div>
+  </div>
+</div></section>
+
+<div class="marquee" aria-hidden="true"><div class="mq"><span>Skincare ✦ Cabelo ✦ Unhas ✦ Rotina de mãe ✦ Casa ✦ Moda ✦ Viagem ✦ Vida real ✦</span><span>Skincare ✦ Cabelo ✦ Unhas ✦ Rotina de mãe ✦ Casa ✦ Moda ✦ Viagem ✦ Vida real ✦</span></div></div>
+
+<section style="background:var(--butter)"><div class="wrap">
+  <div class="t">8h30 · Café e caixinhas</div>
+  <h2>Marcas com quem já criei</h2>
+  <div class="logos" id="logos"></div>
+  <p class="note" style="margin-top:28px">e algumas cenas desses vídeos ↓</p>
+  <div class="polas">
+    <div class="pola" style="transform:rotate(-2deg)"><div class="tape"></div><img src="assets/p/downy.jpg" alt="Cena do vídeo para Downy"><div class="cap">Downy</div></div>
+    <div class="pola" style="transform:rotate(2deg)"><div class="tape"></div><img src="assets/p/omo.jpg" alt="Cena do vídeo para Omo"><div class="cap">Omo</div></div>
+    <div class="pola" style="transform:rotate(1.5deg)"><div class="tape"></div><img src="assets/p/insider.jpg" alt="Cena do vídeo para Insider"><div class="cap">Insider</div></div>
+    <div class="pola" style="transform:rotate(-1.5deg)"><div class="tape"></div><img src="assets/p/forja.jpg" alt="Cena do vídeo para Forja"><div class="cap">Forja</div></div>
+  </div>
+</div></section>
+
+<section id="videos"><div class="wrap">
+  <div class="t">10h00 · O que saiu hoje</div>
+  <h2>Meus vídeos, por categoria</h2>
+  <p>Dá o play aqui mesmo. Cada um foi roteirizado, gravado e editado por mim.</p>
+  <nav class="tabs" aria-label="Categorias">
+    <a class="btn" href="#cat-beleza">Beleza</a>
+    <a class="btn" href="#cat-mae">Casa e rotina de mãe</a>
+    <a class="btn" href="#cat-moda">Moda</a>
+    <a class="btn" href="#cat-bem">Bem-estar</a>
+  </nav>
+  <p class="note only-mobile" style="margin-top:6px">desliza pro lado →</p>
+  <div id="grupos"></div>
+</div></section>
+
+<section class="anat"><div class="wrap">
+  <div class="t">14h00 · Hora da soneca (e da edição)</div>
+  <h2>Anatomia de um vídeo meu</h2>
+  <p>Omo: um passeio, muita lama e um dia que fica. 40 segundos.</p>
+  <div class="anat-grid">
+    <div>
+      <div class="scroll frames" style="margin-top:20px" id="frames"></div>
+      <p class="note only-mobile" style="margin-top:8px">desliza pro lado →</p>
+      <div class="timeline">
+        <div>0s<br>Gancho</div><div>5s<br>História</div><div>27s<br>O problema</div><div>30s<br>Produto</div><div>35s<br>Fechamento</div>
+      </div>
+    </div>
+    <div class="full">
+      <p class="note" style="margin-bottom:10px">agora assiste inteiro ↓</p>
+      <video controls preload="none" poster="assets/a/1.jpg" aria-label="Vídeo completo para Omo"><source src="assets/v/omo.mp4" type="video/mp4"></video>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap two">
+  <div>
+    <div class="t">16h00 · A agenda</div>
+    <h2>Como funciona</h2>
+    <ol class="steps">
+      <li><span class="n">1</span><div><b>Briefing e produto</b><small>Você me conta o objetivo e eu recebo o produto.</small></div></li>
+      <li><span class="n">2</span><div><b>Roteiro em até 3 dias úteis</b><small>Você aprova antes de eu gravar.</small></div></li>
+      <li><span class="n">3</span><div><b>Gravação e edição</b><small>Eu mesma gravo e edito, na minha rotina real.</small></div></li>
+      <li><span class="n">4</span><div><b>Entrega em até 7 dias úteis</b><small>Com uma rodada de ajustes incluída.</small></div></li>
+    </ol>
+    <div class="box" style="margin-top:24px">
+      <h3>O que você recebe</h3>
+      <div class="chk"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2F5F7D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Vídeo vertical editado</div>
+      <div class="chk"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2F5F7D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Versão com e sem legenda</div>
+      <div class="chk"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2F5F7D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Pronto para redes e anúncios</div>
+    </div>
+    <div class="extras">
+      <div><b>Extras:</b> variações de gancho, fotos e arquivos brutos.</div>
+      <div><b>Direitos de uso:</b> redes da marca incluídas. Anúncios por 30, 60 ou 90 dias.</div>
+      <div><b>Valores:</b> sob consulta, montados para cada marca.</div>
+    </div>
+  </div>
+  <div id="pedido">
+    <div class="t">17h00 · Monte o seu pedido</div>
+    <div class="builder">
+      <h2 style="font-size:30px">Monte o seu pedido</h2>
+      <p style="font-size:15px">Marca o que você precisa e me manda pelo WhatsApp. Eu te respondo com a proposta e os valores.</p>
+      <div id="passos"></div>
+      <div class="box" style="margin-top:24px;padding:18px">
+        <h3 style="margin-bottom:8px">Seu pedido</h3>
+        <div id="resumo"></div>
+        <a id="enviar" class="btn fill" target="_blank" rel="noopener" href="#" style="width:100%;margin-top:16px">Enviar pelo WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="nums"><div class="wrap">
+  <div class="t">18h00 · Hora do balanço</div>
+  <h2>Números, sem filtro</h2>
+  <div class="nums-grid" style="margin-top:16px">
+    <div>
+      <div class="big">
+        <b>2,5 mil</b>
+        <p style="font-size:15px;line-height:1.45;margin-top:8px">pessoas viram meu conteúdo em 30 dias, o dobro de quem me segue.</p>
+        <p class="note" style="margin-top:10px">e muita gente conversa comigo nos comentários</p>
+      </div>
+      <div class="ngrid">
+        <div><b>5,7 mil</b><span>visualizações de reels</span></div>
+        <div><b>241</b><span>comentários</span></div>
+        <div><b>1,2 mil</b><span>curtidas</span></div>
+        <div><b>1.234</b><span>seguidores no Instagram</span></div>
+      </div>
+    </div>
+    <div>
+      <h3 style="margin-top:18px">Quem me acompanha</h3>
+      <div class="row" style="font-size:15px;padding:11px 0"><span>Mulheres</span><b>69,8%</b></div>
+      <div class="row" style="font-size:15px;padding:11px 0"><span>De 25 a 44 anos</span><b>75,6%</b></div>
+      <div class="row" style="font-size:15px;padding:11px 0"><span>Brasil</span><b>95,7%</b></div>
+      <div class="row" style="font-size:15px;padding:11px 0"><span>Principais cidades</span><b>Porto Alegre, São José, Viamão</b></div>
+      <p style="font-size:12px;margin-top:12px">Instagram · 30/10 a 29/11/2026</p>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="t">20h00 · Fazendo a mala</div>
+  <h2>Próxima parada: Estados Unidos, com meu filho</h2>
+  <p>De 23/01 a 18/02/2027. Três destinos, uma mala de mãe e conteúdo real: o que levar, o que usar e o que vale a pena.</p>
+  <div class="dests" id="dests"></div>
+  <div class="box" style="margin-top:16px">
+    <h3 style="margin-bottom:6px">Quer o seu produto na minha mala?</h3>
+    <p style="font-size:14px;margin-bottom:14px">Vagas para marcas até 18/01/2027.</p>
+    <a class="btn fill" target="_blank" rel="noopener" href="https://wa.me/5548991577774?text=Oi%20Karol!%20Quero%20conversar%20sobre%20a%20viagem%20aos%20EUA.">Quero conversar</a>
+  </div>
+</div></section>
+
+<section id="contato" class="contact"><div class="wrap">
+  <div class="t">22h00 · Boa noite</div>
+  <h2 style="font-size:clamp(34px,4.5vw,48px)">Vamos criar juntos?</h2>
+  <p>Me conta sobre o seu produto e a gente acha o melhor formato.</p>
+  <div class="actions" style="display:flex;flex-direction:column;gap:10px;margin-top:22px">
+    <a class="btn fill" target="_blank" rel="noopener" href="https://wa.me/5548991577774?text=Oi%20Karol!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20uma%20parceria.">WhatsApp · +55 48 99157-7774</a>
+    <a class="btn" href="mailto:karol.parceriasugc@gmail.com?subject=Parceria%20UGC">Enviar e-mail</a>
+    <div class="mail">
+      <label for="email" class="sr">E-mail da Karol</label>
+      <input id="email" readonly value="karol.parceriasugc@gmail.com">
+      <button type="button" id="copiar">Copiar e-mail</button>
+    </div>
+  </div>
+  <div class="links" style="display:flex;flex-wrap:wrap;gap:18px;margin-top:22px;font-size:15px">
+    <a target="_blank" rel="noopener" href="https://www.instagram.com/karolshoff_/">Instagram @karolshoff_</a>
+    <a target="_blank" rel="noopener" href="https://www.tiktok.com/@karolshoffmann">TikTok @karolshoffmann</a>
+  </div>
+  <div class="foot"><span>São José · Santa Catarina · Brasil</span><a href="#topo" style="font-weight:700">Voltar ao topo ↑</a></div>
+</div></section>
+<div class="stripes"></div>
+
+<script>
+const CHECK='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2F5F7D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>';
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+
+// logos
+const logos=[['Pampers','pampers','50px','#FFFFFF'],['Downy','downy','50px','#222C49'],['Omo','omo','44px','#FFFFFF'],['Simple Organic','simple','22px','#FFFFFF'],['Selunia','selunia','52px','#FFFFFF'],['Creamy','creamy','38px','#FFFFFF'],['Risqué','risque','26px','#FFFFFF'],['Goold','goold','54px','#FFFFFF'],['Forever Liss','foreverliss','44px','#CB4B58'],['Insider','insider','18px','#050505'],['YSY Acessórios','ysy','40px','#0C2752'],['Forja','forja','22px','#0F1217'],['Nano4you','nano4you','30px','#151719']];
+const giros=['-2deg','1.5deg','0deg','2deg','-1deg','0deg'];
+document.getElementById('logos').innerHTML=logos.map(([n,f,h,bg],i)=>`<div class="logo" style="background:${bg};transform:rotate(${giros[i%6]})"><img src="assets/l/${f}.png" alt="${esc(n)}" style="max-height:${h}"></div>`).join('');
+
+// videos
+const grupos=[
+ ['cat-beleza','Beleza',[['Forever Liss','Pós-parto: o meu cabelo voltou','foreverliss'],['Risqué','Unhas em casa com Diamond Gel','risque'],['Simple Organic','No evento #SimpleMeEscolhe','simple'],['Creamy','Minha rotina de skincare','creamy']]],
+ ['cat-mae','Casa e rotina de mãe',[['Omo','A roupa a gente lava. Esse dia fica.','omo'],['Pampers','Eu precisava te mostrar isso','pampers'],['Nano4you','Limpeza da air fryer e do forno','nano4you'],['Downy','Dia de trocar a roupa de cama','downy']]],
+ ['cat-moda','Moda e acessórios',[['Insider','Black Insider','insider'],['YSY Acessórios','Dia de praia com semijoias','ysy']]],
+ ['cat-bem','Bem-estar',[['Forja','Treino de mãe em casa','forja']]]
+];
+document.getElementById('grupos').innerHTML=grupos.map(([id,t,itens])=>`<div class="grp" id="${id}"><h3>${t}</h3><div class="scroll">${itens.map(([m,l,f])=>`<div class="card"><video controls preload="none" poster="assets/c/${f}.jpg" aria-label="Vídeo para ${esc(m)}"><source src="assets/v/${f}.mp4" type="video/mp4"></video><b>${esc(m)}</b><span>${esc(l)}</span></div>`).join('')}</div></div>`).join('');
+
+// anatomy
+const anat=[['0s','o gancho é a vida real, não o produto','-5deg'],['5s a 25s','a história: passeio, natureza e meu filho na água','4deg'],['27s','o problema aparece sozinho: o saldo do dia','-3deg'],['30s','o produto entra como solução ✓','5deg'],['35s','“a roupa a gente lava. esse dia fica.”','-4deg']];
+const alts=['Abertura: conhecemos um lugar novo hoje','Eu e meu filho no passeio','O saldo do dia: roupa suja de lama','Omo na máquina de lavar','Roupa limpa sendo dobrada'];
+document.getElementById('frames').innerHTML=anat.map(([t,n,g],i)=>`<div class="fr"><div class="tape" style="transform:rotate(${g})"></div><img src="assets/a/${i+1}.jpg" alt="${alts[i]}"><span class="tempo">${t}</span><p class="note">${n}</p></div>`).join('');
+
+// trip
+const dests=[['23/01 a 01/02','Nova York','Inverno, cafés e roteiros a pé',['Skincare para o frio','Cabelo que sobrevive ao gorro','Looks e acessórios de inverno']],['01/02 a 13/02','Orlando','Parques do dia inteiro',['A mochila do meu filho para o parque','Roupa suja de parque e lavanderia na viagem','Cuidados com o sol']],['13/02 a 18/02','Miami Beach','Praia e dias mais leves',['Pós-sol e hidratação','Cabelo depois da praia','Unhas e acessórios de férias']]];
+document.getElementById('dests').innerHTML=dests.map(([d,c,s,ids])=>`<div class="dest"><div class="stripes"></div><div class="in"><span class="chip">${d}</span><h3>${c}</h3><p style="font-size:14px;margin-bottom:10px">${s}</p>${ids.map(i=>`<div class="chk" style="margin-top:6px">${CHECK}${i}</div>`).join('')}</div></div>`).join('');
+
+// only one video plays at a time
+document.addEventListener('play',e=>{document.querySelectorAll('video').forEach(v=>{if(v!==e.target)v.pause()})},true);
+
+// order builder
+const st={fmt:['Vídeo UGC'],qtd:'1',ext:[],ads:'Não vou anunciar'};
+const passos=[['fmt','1. O que você precisa?',['Vídeo UGC','Reels no meu perfil','Stories','Unboxing e review','Fotos lifestyle','Conteúdo da viagem aos EUA'],true],['qtd','2. Quantos vídeos?',['1','2','3','4 ou mais'],false],['ext','3. Algum extra?',['Variações de gancho','Fotos do produto','Arquivos brutos'],true],['ads','4. Uso em anúncios',['Não vou anunciar','30 dias','60 dias','90 dias'],false]];
+function render(){
+  document.getElementById('passos').innerHTML=passos.map(([k,t,ops,multi])=>`<div class="step"><b>${t}</b><div class="opts">${ops.map(o=>{const on=multi?st[k].includes(o):st[k]===o;return `<button type="button" class="opt" data-k="${k}" data-v="${esc(o)}" aria-pressed="${on}">${o}</button>`}).join('')}</div></div>`).join('');
+  const fmt=st.fmt.length?st.fmt.join(', '):'A definir', ext=st.ext.length?st.ext.join(', '):'Nenhum';
+  document.getElementById('resumo').innerHTML=[['Formatos',fmt],['Vídeos',st.qtd],['Extras',ext],['Anúncios',st.ads]].map(([k,v])=>`<div class="row"><span>${k}</span><b>${esc(v)}</b></div>`).join('');
+  const msg='Oi Karol! Vi seu portfólio e montei um pedido:\n• Formatos: '+fmt+'\n• Vídeos: '+st.qtd+'\n• Extras: '+ext+'\n• Uso em anúncios: '+st.ads+'\nPode me mandar uma proposta?';
+  document.getElementById('enviar').href='https://wa.me/5548991577774?text='+encodeURIComponent(msg);
+}
+document.getElementById('passos').addEventListener('click',e=>{
+  const b=e.target.closest('.opt'); if(!b) return;
+  const k=b.dataset.k, v=b.dataset.v, multi=Array.isArray(st[k]);
+  if(multi) st[k]=st[k].includes(v)?st[k].filter(x=>x!==v):st[k].concat(v); else st[k]=v;
+  render();
+});
+render();
+
+// copy e-mail
+document.getElementById('copiar').addEventListener('click',async e=>{
+  const inp=document.getElementById('email'); let ok=false;
+  try{await navigator.clipboard.writeText(inp.value);ok=true}catch(_){}
+  if(!ok){try{inp.focus();inp.select();inp.setSelectionRange(0,99);ok=document.execCommand('copy')}catch(_){}}
+  e.target.textContent=ok?'Copiado ✓':'Selecionado';
+});
+</script>
+</body>
+</html>
