@@ -8,8 +8,8 @@
 <meta property="og:title" content="Karol Hoffmann · Criadora UGC">
 <meta property="og:description" content="Gravado entre uma soneca e outra. Vídeos reais de beleza, maternidade, casa e moda.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://karolhoffmann-ugc.github.io/">
-<meta property="og:image" content="https://karolhoffmann-ugc.github.io/assets/og.jpg">
+<meta property="og:url" content="https://karolhoffmann-ugc.github.io/karolhoffmann-ugc/">
+<meta property="og:image" content="https://karolhoffmann-ugc.github.io/karolhoffmann-ugc/assets/og.jpg">
 <meta name="theme-color" content="#FBF7EF">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -168,242 +168,370 @@ header{border-bottom:1px solid #EADFC8}
   .contact .actions{max-width:460px;margin:22px auto 0}
   .contact .links{justify-content:center}
 }
+.photos{column-count:2;column-gap:12px;margin-top:20px}
+.ph-item{position:relative;break-inside:avoid;margin:0 0 12px;border:0;padding:0;background:none;cursor:zoom-in;display:block;width:100%}
+.ph-item img{width:100%;border-radius:14px}
+.ph-tag{position:absolute;left:10px;bottom:10px;background:rgba(251,247,239,.92);color:var(--brown);border-radius:999px;padding:5px 10px;font:700 12px/1 'DM Sans',sans-serif}
+.lb{position:fixed;inset:0;background:rgba(40,28,20,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:88vh;border-radius:12px}
+.lb button{position:absolute;top:14px;right:14px;min-height:44px;padding:0 16px;border-radius:999px;border:0;background:var(--cream);color:var(--brown);font:700 14px/1 'DM Sans',sans-serif;cursor:pointer}
+@media (min-width:860px){.photos{column-count:4;column-gap:18px}.ph-item{margin-bottom:18px}}
+.two{display:grid;gap:44px}
+.hdr-right{display:flex;align-items:center;gap:10px}
+.lang{display:flex;border:2px solid var(--brown);border-radius:999px;overflow:hidden}
+.lang button{min-height:40px;min-width:44px;padding:0 10px;border:0;background:transparent;color:var(--brown);font:700 13px/1 'DM Sans',sans-serif;letter-spacing:.04em;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--brown);color:var(--cream)}
+.hdr-contact{min-height:44px;padding:0 16px;font-size:14px}
+.arow{font-size:15px;padding:11px 0}
+@media (max-width:419px){.hdr-contact{display:none}}
 </style>
 </head>
 <body>
 <div class="stripes"></div>
 <header id="topo"><div class="wrap">
-  <div class="brand"><b>Karol Hoffmann</b><span>Criadora UGC · São José, SC</span></div>
-  <a class="btn fill" href="#contato" style="min-height:44px;padding:0 16px;font-size:14px">Contato</a>
+  <div class="brand"><b>Karol Hoffmann</b><span data-t="brand_sub"></span></div>
+  <div class="hdr-right">
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="pt" aria-label="Português (Brasil)">BR</button>
+      <button type="button" data-lang="en" aria-label="English (US)">US</button>
+    </div>
+    <a class="btn fill hdr-contact" href="#contato" data-t="contato"></a>
+  </div>
 </div></header>
 
 <section><div class="wrap hero-grid">
   <div>
-    <div class="t">7h00 · Bom dia</div>
-    <h1>Gravado entre uma soneca e outra.</h1>
+    <div class="t" data-t="t1"></div>
+    <h1 data-t="h1"></h1>
     <div class="chat">
-      <div class="bub m">Quem é a Karol?</div>
-      <div class="bub k">Mãe, criadora UGC e editora dos meus próprios vídeos. Moro em São José, SC, e gravo onde a vida acontece: na cozinha, na lavanderia, no parque.</div>
-      <div class="bub m">E que vídeos você faz?</div>
-      <div class="bub k">Rotina real: beleza, infantil, casa e moda. Do jeito que eu contaria para uma amiga.</div>
-      <div class="bub m">Você edita também?</div>
-      <div class="bub k">Roteiro, gravação e edição, tudo comigo. Sua marca recebe o vídeo pronto para usar.</div>
-      <div class="bub m">E com criança em casa, dá tempo?</div>
-      <div class="bub k">Dá. Meu melhor horário de gravação se chama soneca.</div>
+      <div class="bub m" data-t="q1"></div>
+      <div class="bub k" data-t="a1"></div>
+      <div class="bub m" data-t="q2"></div>
+      <div class="bub k" data-t="a2"></div>
+      <div class="bub m" data-t="q3"></div>
+      <div class="bub k" data-t="a3"></div>
+      <div class="bub m" data-t="q4"></div>
+      <div class="bub k" data-t="a4"></div>
     </div>
     <div class="cta">
-      <a class="btn fill" href="#videos">Ver meus vídeos ↓</a>
-      <a class="btn" target="_blank" rel="noopener" href="https://wa.me/5548991577774?text=Oi%20Karol!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20uma%20parceria.">Chamar no WhatsApp</a>
+      <a class="btn fill" href="#videos" data-t="cta1"></a>
+      <a class="btn wa" data-wa="wa_hi" target="_blank" rel="noopener" href="#" data-t="cta2"></a>
     </div>
   </div>
   <div class="hero-side stats">
-    <div class="stat"><b>13</b><span>marcas com quem já criei</span></div>
-    <div class="stat"><b>2,5 mil</b><span>pessoas alcançadas em 30 dias</span></div>
-    <div class="stat"><b>241</b><span>comentários em 30 dias</span></div>
+    <div class="stat"><b>13</b><span data-t="s1"></span></div>
+    <div class="stat"><b data-t="s2n"></b><span data-t="s2"></span></div>
+    <div class="stat"><b>241</b><span data-t="s3"></span></div>
   </div>
 </div></section>
 
-<div class="marquee" aria-hidden="true"><div class="mq"><span>Skincare ✦ Cabelo ✦ Unhas ✦ Rotina de mãe ✦ Casa ✦ Moda ✦ Viagem ✦ Vida real ✦</span><span>Skincare ✦ Cabelo ✦ Unhas ✦ Rotina de mãe ✦ Casa ✦ Moda ✦ Viagem ✦ Vida real ✦</span></div></div>
+<div class="marquee" aria-hidden="true"><div class="mq"><span data-t="mq"></span><span data-t="mq"></span></div></div>
 
 <section style="background:var(--butter)"><div class="wrap">
-  <div class="t">8h30 · Café e caixinhas</div>
-  <h2>Marcas com quem já criei</h2>
+  <div class="t" data-t="t2"></div>
+  <h2 data-t="h_brands"></h2>
   <div class="logos" id="logos"></div>
-  <p class="note" style="margin-top:28px">e algumas cenas desses vídeos ↓</p>
-  <div class="polas">
-    <div class="pola" style="transform:rotate(-2deg)"><div class="tape"></div><img src="assets/p/downy.jpg" alt="Cena do vídeo para Downy"><div class="cap">Downy</div></div>
-    <div class="pola" style="transform:rotate(2deg)"><div class="tape"></div><img src="assets/p/omo.jpg" alt="Cena do vídeo para Omo"><div class="cap">Omo</div></div>
-    <div class="pola" style="transform:rotate(1.5deg)"><div class="tape"></div><img src="assets/p/insider.jpg" alt="Cena do vídeo para Insider"><div class="cap">Insider</div></div>
-    <div class="pola" style="transform:rotate(-1.5deg)"><div class="tape"></div><img src="assets/p/forja.jpg" alt="Cena do vídeo para Forja"><div class="cap">Forja</div></div>
-  </div>
+  <p class="note" style="margin-top:28px" data-t="scenes"></p>
+  <div class="polas" id="polas"></div>
 </div></section>
 
 <section id="videos"><div class="wrap">
-  <div class="t">10h00 · O que saiu hoje</div>
-  <h2>Meus vídeos, por categoria</h2>
-  <p>Dá o play aqui mesmo. Cada um foi roteirizado, gravado e editado por mim.</p>
-  <nav class="tabs" aria-label="Categorias">
-    <a class="btn" href="#cat-beleza">Beleza</a>
-    <a class="btn" href="#cat-mae">Casa e rotina de mãe</a>
-    <a class="btn" href="#cat-moda">Moda</a>
-    <a class="btn" href="#cat-bem">Bem-estar</a>
-  </nav>
-  <p class="note only-mobile" style="margin-top:6px">desliza pro lado →</p>
+  <div class="t" data-t="t3"></div>
+  <h2 data-t="h_videos"></h2>
+  <p data-t="p_videos"></p>
+  <nav class="tabs" id="tabs"></nav>
+  <p class="note only-mobile" style="margin-top:6px" data-t="swipe"></p>
   <div id="grupos"></div>
 </div></section>
 
+<section style="background:var(--butter)"><div class="wrap">
+  <div class="t" data-t="t_photo"></div>
+  <h2 data-t="h_photo"></h2>
+  <p data-t="p_photo"></p>
+  <div class="photos" id="photos"></div>
+</div></section>
+<div class="lb" id="lb" role="dialog" aria-modal="true"><button type="button" id="lbclose" data-t="close"></button><img id="lbimg" alt=""></div>
+
 <section class="anat"><div class="wrap">
-  <div class="t">14h00 · Hora da soneca (e da edição)</div>
-  <h2>Anatomia de um vídeo meu</h2>
-  <p>Omo: um passeio, muita lama e um dia que fica. 40 segundos.</p>
+  <div class="t" data-t="t4"></div>
+  <h2 data-t="h_anat"></h2>
+  <p data-t="p_anat"></p>
   <div class="anat-grid">
     <div>
       <div class="scroll frames" style="margin-top:20px" id="frames"></div>
-      <p class="note only-mobile" style="margin-top:8px">desliza pro lado →</p>
-      <div class="timeline">
-        <div>0s<br>Gancho</div><div>5s<br>História</div><div>27s<br>O problema</div><div>30s<br>Produto</div><div>35s<br>Fechamento</div>
-      </div>
+      <p class="note only-mobile" style="margin-top:8px" data-t="swipe"></p>
+      <div class="timeline" id="timeline"></div>
     </div>
     <div class="full">
-      <p class="note" style="margin-bottom:10px">agora assiste inteiro ↓</p>
-      <video controls preload="none" poster="assets/a/1.jpg" aria-label="Vídeo completo para Omo"><source src="assets/v/omo.mp4" type="video/mp4"></video>
+      <p class="note" style="margin-bottom:10px" data-t="watch"></p>
+      <video controls preload="none" poster="assets/a/1.jpg" id="fullvid"><source src="assets/v/omo.mp4" type="video/mp4"></video>
     </div>
   </div>
 </div></section>
 
 <section><div class="wrap two">
   <div>
-    <div class="t">16h00 · A agenda</div>
-    <h2>Como funciona</h2>
+    <div class="t" data-t="t5"></div>
+    <h2 data-t="h_how"></h2>
     <ol class="steps">
-      <li><span class="n">1</span><div><b>Briefing e produto</b><small>Você me conta o objetivo e eu recebo o produto.</small></div></li>
-      <li><span class="n">2</span><div><b>Roteiro em até 3 dias úteis</b><small>Você aprova antes de eu gravar.</small></div></li>
-      <li><span class="n">3</span><div><b>Gravação e edição</b><small>Eu mesma gravo e edito, na minha rotina real.</small></div></li>
-      <li><span class="n">4</span><div><b>Entrega em até 7 dias úteis</b><small>Com uma rodada de ajustes incluída.</small></div></li>
+      <li><span class="n">1</span><div><b data-t="st1"></b><small data-t="st1s"></small></div></li>
+      <li><span class="n">2</span><div><b data-t="st2"></b><small data-t="st2s"></small></div></li>
+      <li><span class="n">3</span><div><b data-t="st3"></b><small data-t="st3s"></small></div></li>
+      <li><span class="n">4</span><div><b data-t="st4"></b><small data-t="st4s"></small></div></li>
     </ol>
     <div class="box" style="margin-top:24px">
-      <h3>O que você recebe</h3>
-      <div class="chk"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2F5F7D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Vídeo vertical editado</div>
-      <div class="chk"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2F5F7D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Versão com e sem legenda</div>
-      <div class="chk"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2F5F7D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Pronto para redes e anúncios</div>
+      <h3 data-t="h_get"></h3>
+      <div class="chk" data-check="get1"></div>
+      <div class="chk" data-check="get2"></div>
+      <div class="chk" data-check="get3"></div>
     </div>
     <div class="extras">
-      <div><b>Extras:</b> variações de gancho, fotos e arquivos brutos.</div>
-      <div><b>Direitos de uso:</b> redes da marca incluídas. Anúncios por 30, 60 ou 90 dias.</div>
-      <div><b>Valores:</b> sob consulta, montados para cada marca.</div>
+      <div data-t="ex1"></div>
+      <div data-t="ex2"></div>
+      <div data-t="ex3"></div>
     </div>
   </div>
   <div id="pedido">
-    <div class="t">17h00 · Monte o seu pedido</div>
+    <div class="t" data-t="t6"></div>
     <div class="builder">
-      <h2 style="font-size:30px">Monte o seu pedido</h2>
-      <p style="font-size:15px">Marca o que você precisa e me manda pelo WhatsApp. Eu te respondo com a proposta e os valores.</p>
+      <h2 style="font-size:30px" data-t="h_build"></h2>
+      <p style="font-size:15px" data-t="p_build"></p>
       <div id="passos"></div>
       <div class="box" style="margin-top:24px;padding:18px">
-        <h3 style="margin-bottom:8px">Seu pedido</h3>
+        <h3 style="margin-bottom:8px" data-t="h_sum"></h3>
         <div id="resumo"></div>
-        <a id="enviar" class="btn fill" target="_blank" rel="noopener" href="#" style="width:100%;margin-top:16px">Enviar pelo WhatsApp</a>
+        <a id="enviar" class="btn fill" target="_blank" rel="noopener" href="#" style="width:100%;margin-top:16px" data-t="send"></a>
       </div>
     </div>
   </div>
 </div></section>
 
 <section class="nums"><div class="wrap">
-  <div class="t">18h00 · Hora do balanço</div>
-  <h2>Números, sem filtro</h2>
+  <div class="t" data-t="t7"></div>
+  <h2 data-t="h_nums"></h2>
   <div class="nums-grid" style="margin-top:16px">
     <div>
       <div class="big">
-        <b>2,5 mil</b>
-        <p style="font-size:15px;line-height:1.45;margin-top:8px">pessoas viram meu conteúdo em 30 dias, o dobro de quem me segue.</p>
-        <p class="note" style="margin-top:10px">e muita gente conversa comigo nos comentários</p>
+        <b data-t="s2n"></b>
+        <p style="font-size:15px;line-height:1.45;margin-top:8px" data-t="big_p"></p>
+        <p class="note" style="margin-top:10px" data-t="big_note"></p>
       </div>
       <div class="ngrid">
-        <div><b>5,7 mil</b><span>visualizações de reels</span></div>
-        <div><b>241</b><span>comentários</span></div>
-        <div><b>1,2 mil</b><span>curtidas</span></div>
-        <div><b>1.234</b><span>seguidores no Instagram</span></div>
+        <div><b data-t="n1"></b><span data-t="n1s"></span></div>
+        <div><b>241</b><span data-t="n2s"></span></div>
+        <div><b data-t="n3"></b><span data-t="n3s"></span></div>
+        <div><b data-t="n4"></b><span data-t="n4s"></span></div>
       </div>
     </div>
     <div>
-      <h3 style="margin-top:18px">Quem me acompanha</h3>
-      <div class="row" style="font-size:15px;padding:11px 0"><span>Mulheres</span><b>69,8%</b></div>
-      <div class="row" style="font-size:15px;padding:11px 0"><span>De 25 a 44 anos</span><b>75,6%</b></div>
-      <div class="row" style="font-size:15px;padding:11px 0"><span>Brasil</span><b>95,7%</b></div>
-      <div class="row" style="font-size:15px;padding:11px 0"><span>Principais cidades</span><b>Porto Alegre, São José, Viamão</b></div>
-      <p style="font-size:12px;margin-top:12px">Instagram · 30/10 a 29/11/2026</p>
+      <h3 style="margin-top:18px" data-t="h_aud"></h3>
+      <div class="row arow"><span data-t="r1"></span><b data-t="r1v"></b></div>
+      <div class="row arow"><span data-t="r2"></span><b data-t="r2v"></b></div>
+      <div class="row arow"><span data-t="r3"></span><b data-t="r3v"></b></div>
+      <div class="row arow"><span data-t="r4"></span><b>Porto Alegre, São José, Viamão</b></div>
+      <p style="font-size:12px;margin-top:12px" data-t="src"></p>
     </div>
   </div>
 </div></section>
 
 <section><div class="wrap">
-  <div class="t">20h00 · Fazendo a mala</div>
-  <h2>Próxima parada: Estados Unidos, com meu filho</h2>
-  <p>De 23/01 a 18/02/2027. Três destinos, uma mala de mãe e conteúdo real: o que levar, o que usar e o que vale a pena.</p>
+  <div class="t" data-t="t8"></div>
+  <h2 data-t="h_trip"></h2>
+  <p data-t="p_trip"></p>
   <div class="dests" id="dests"></div>
   <div class="box" style="margin-top:16px">
-    <h3 style="margin-bottom:6px">Quer o seu produto na minha mala?</h3>
-    <p style="font-size:14px;margin-bottom:14px">Vagas para marcas até 18/01/2027.</p>
-    <a class="btn fill" target="_blank" rel="noopener" href="https://wa.me/5548991577774?text=Oi%20Karol!%20Quero%20conversar%20sobre%20a%20viagem%20aos%20EUA.">Quero conversar</a>
+    <h3 style="margin-bottom:6px" data-t="h_bag"></h3>
+    <p style="font-size:14px;margin-bottom:14px" data-t="p_bag"></p>
+    <a class="btn fill" data-wa="wa_trip" target="_blank" rel="noopener" href="#" data-t="talk"></a>
   </div>
 </div></section>
 
 <section id="contato" class="contact"><div class="wrap">
-  <div class="t">22h00 · Boa noite</div>
-  <h2 style="font-size:clamp(34px,4.5vw,48px)">Vamos criar juntos?</h2>
-  <p>Me conta sobre o seu produto e a gente acha o melhor formato.</p>
+  <div class="t" data-t="t9"></div>
+  <h2 style="font-size:clamp(34px,4.5vw,48px)" data-t="h_end"></h2>
+  <p data-t="p_end"></p>
   <div class="actions" style="display:flex;flex-direction:column;gap:10px;margin-top:22px">
-    <a class="btn fill" target="_blank" rel="noopener" href="https://wa.me/5548991577774?text=Oi%20Karol!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20uma%20parceria.">WhatsApp · +55 48 99157-7774</a>
-    <a class="btn" href="mailto:karol.parceriasugc@gmail.com?subject=Parceria%20UGC">Enviar e-mail</a>
+    <a class="btn fill" data-wa="wa_hi" target="_blank" rel="noopener" href="#">WhatsApp · +55 48 99157-7774</a>
+    <a class="btn" id="mailto" href="#" data-t="mail"></a>
     <div class="mail">
-      <label for="email" class="sr">E-mail da Karol</label>
+      <label for="email" class="sr" data-t="mail_label"></label>
       <input id="email" readonly value="karol.parceriasugc@gmail.com">
-      <button type="button" id="copiar">Copiar e-mail</button>
+      <button type="button" id="copiar"></button>
     </div>
   </div>
   <div class="links" style="display:flex;flex-wrap:wrap;gap:18px;margin-top:22px;font-size:15px">
     <a target="_blank" rel="noopener" href="https://www.instagram.com/karolshoff_/">Instagram @karolshoff_</a>
     <a target="_blank" rel="noopener" href="https://www.tiktok.com/@karolshoffmann">TikTok @karolshoffmann</a>
   </div>
-  <div class="foot"><span>São José · Santa Catarina · Brasil</span><a href="#topo" style="font-weight:700">Voltar ao topo ↑</a></div>
+  <div class="foot"><span data-t="place"></span><a href="#topo" style="font-weight:700" data-t="top"></a></div>
 </div></section>
 <div class="stripes"></div>
-
 <script>
+const T={
+pt:{
+ title:'Karol Hoffmann · Criadora UGC',
+ brand_sub:'Criadora UGC · São José, SC', contato:'Contato',
+ t1:'7h00 · Bom dia', h1:'Gravado entre uma soneca e outra.',
+ q1:'Quem é a Karol?', a1:'Mãe, criadora UGC e editora dos meus próprios vídeos. Moro em São José, SC, e gravo onde a vida acontece: na cozinha, na lavanderia, no parque.',
+ q2:'E que vídeos você faz?', a2:'Rotina real: beleza, infantil, casa e moda. Do jeito que eu contaria para uma amiga.',
+ q3:'Você edita também?', a3:'Roteiro, gravação e edição, tudo comigo. Sua marca recebe o vídeo pronto para usar.',
+ q4:'E com criança em casa, dá tempo?', a4:'Dá. Meu melhor horário de gravação se chama soneca.',
+ cta1:'Ver meus vídeos ↓', cta2:'Chamar no WhatsApp',
+ s1:'marcas com quem já criei', s2n:'2,5 mil', s2:'pessoas alcançadas em 30 dias', s3:'comentários em 30 dias',
+ mq:'Skincare ✦ Cabelo ✦ Unhas ✦ Rotina de mãe ✦ Casa ✦ Moda ✦ Viagem ✦ Vida real ✦',
+ t2:'8h30 · Café e caixinhas', h_brands:'Marcas com quem já criei', scenes:'e algumas cenas desses vídeos ↓', scene_alt:'Cena do vídeo para ',
+ t3:'10h00 · O que saiu hoje', h_videos:'Meus vídeos, por categoria', p_videos:'Dá o play aqui mesmo. Cada um foi roteirizado, gravado e editado por mim.', swipe:'desliza pro lado →', cats:'Categorias', vid_aria:'Vídeo para ',
+ t_photo:'12h00 · Pausa para a foto', h_photo:'Fotos lifestyle', p_photo:'Além do vídeo, também entrego fotos do produto na rotina real, prontas para site, e-commerce e redes. Toque ou clique para ampliar.', close:'Fechar ✕', photo_alt:'Foto lifestyle para ',
+ t4:'14h00 · Hora da soneca (e da edição)', h_anat:'Anatomia de um vídeo meu', p_anat:'Omo: um passeio, muita lama e um dia que fica. 40 segundos.', watch:'agora assiste inteiro ↓', full_aria:'Vídeo completo para Omo',
+ tl:['Gancho','História','O problema','Produto','Fechamento'],
+ t5:'16h00 · A agenda', h_how:'Como funciona',
+ st1:'Briefing e produto', st1s:'Você me conta o objetivo e eu recebo o produto.',
+ st2:'Roteiro em até 3 dias úteis', st2s:'Você aprova antes de eu gravar.',
+ st3:'Gravação e edição', st3s:'Eu mesma gravo e edito, na minha rotina real.',
+ st4:'Entrega em até 7 dias úteis', st4s:'Com uma rodada de ajustes incluída.',
+ h_get:'O que você recebe', get1:'Vídeo vertical editado', get2:'Versão com e sem legenda', get3:'Pronto para redes e anúncios',
+ ex1:'<b>Extras:</b> variações de gancho, fotos e arquivos brutos.', ex2:'<b>Direitos de uso:</b> redes da marca incluídas. Anúncios por 30, 60 ou 90 dias.', ex3:'<b>Valores:</b> sob consulta, montados para cada marca.',
+ t6:'17h00 · Monte o seu pedido', h_build:'Monte o seu pedido', p_build:'Marca o que você precisa e me manda pelo WhatsApp. Eu te respondo com a proposta e os valores.',
+ h_sum:'Seu pedido', send:'Enviar pelo WhatsApp',
+ steps:[['1. O que você precisa?',['Vídeo UGC','Reels no meu perfil','Stories','Unboxing e review','Fotos lifestyle','Conteúdo da viagem aos EUA']],['2. Quantos vídeos?',['1','2','3','4 ou mais']],['3. Algum extra?',['Variações de gancho','Fotos do produto','Arquivos brutos']],['4. Uso em anúncios',['Não vou anunciar','30 dias','60 dias','90 dias']]],
+ sum:['Formatos','Vídeos','Extras','Anúncios'], tbd:'A definir', none:'Nenhum',
+ msg:(f,q,e,a)=>'Oi Karol! Vi seu portfólio e montei um pedido:\n• Formatos: '+f+'\n• Vídeos: '+q+'\n• Extras: '+e+'\n• Uso em anúncios: '+a+'\nPode me mandar uma proposta?',
+ t7:'18h00 · Hora do balanço', h_nums:'Números, sem filtro', big_p:'pessoas viram meu conteúdo em 30 dias, o dobro de quem me segue.', big_note:'e muita gente conversa comigo nos comentários',
+ n1:'5,7 mil', n1s:'visualizações de reels', n2s:'comentários', n3:'1,2 mil', n3s:'curtidas', n4:'1.234', n4s:'seguidores no Instagram',
+ h_aud:'Quem me acompanha', r1:'Mulheres', r1v:'69,8%', r2:'De 25 a 44 anos', r2v:'75,6%', r3:'Brasil', r3v:'95,7%', r4:'Principais cidades', src:'Instagram · 30/10 a 29/11/2026',
+ t8:'20h00 · Fazendo a mala', h_trip:'Próxima parada: Estados Unidos, com meu filho', p_trip:'De 23/01 a 18/02/2027. Três destinos, uma mala de mãe e conteúdo real: o que levar, o que usar e o que vale a pena.',
+ dests:[['23/01 a 01/02','Nova York','Inverno, cafés e roteiros a pé',['Skincare para o frio','Cabelo que sobrevive ao gorro','Looks e acessórios de inverno']],['01/02 a 13/02','Orlando','Parques do dia inteiro',['A mochila do meu filho para o parque','Roupa suja de parque e lavanderia na viagem','Cuidados com o sol']],['13/02 a 18/02','Miami Beach','Praia e dias mais leves',['Pós-sol e hidratação','Cabelo depois da praia','Unhas e acessórios de férias']]],
+ h_bag:'Quer o seu produto na minha mala?', p_bag:'Vagas para marcas até 18/01/2027.', talk:'Quero conversar',
+ t9:'22h00 · Boa noite', h_end:'Vamos criar juntos?', p_end:'Me conta sobre o seu produto e a gente acha o melhor formato.',
+ mail:'Enviar e-mail', mail_subj:'Parceria UGC', mail_label:'E-mail da Karol', copy:'Copiar e-mail', copied:'Copiado ✓', selected:'Selecionado',
+ place:'São José · Santa Catarina · Brasil', top:'Voltar ao topo ↑',
+ wa_hi:'Oi Karol! Vi seu portfólio e quero conversar sobre uma parceria.', wa_trip:'Oi Karol! Quero conversar sobre a viagem aos EUA.',
+ groups:['Beleza','Casa e rotina de mãe','Moda e acessórios','Bem-estar'], tabs:['Beleza','Casa e rotina de mãe','Moda','Bem-estar'],
+ lines:{foreverliss:'Pós-parto: o meu cabelo voltou',risque:'Unhas em casa com Diamond Gel',simple:'No evento #SimpleMeEscolhe',creamy:'Minha rotina de skincare',omo:'A roupa a gente lava. Esse dia fica.',pampers:'Eu precisava te mostrar isso',nano4you:'Limpeza da air fryer e do forno',downy:'Dia de trocar a roupa de cama',insider:'Black Insider',ysy:'Dia de praia com semijoias',forja:'Treino de mãe em casa'},
+ anat:[['0s','o gancho é a vida real, não o produto','Abertura: conhecemos um lugar novo hoje'],['5s a 25s','a história: passeio, natureza e meu filho na água','Eu e meu filho no passeio'],['27s','o problema aparece sozinho: o saldo do dia','O saldo do dia: roupa suja de lama'],['30s','o produto entra como solução ✓','Omo na máquina de lavar'],['35s','“a roupa a gente lava. esse dia fica.”','Roupa limpa sendo dobrada']]
+},
+en:{
+ title:'Karol Hoffmann · UGC Creator',
+ brand_sub:'UGC Creator · São José, Brazil', contato:'Contact',
+ t1:'7:00 am · Good morning', h1:'Filmed between one nap and the next.',
+ q1:'Who is Karol?', a1:'A mom, UGC creator and editor of my own videos. I live in São José, Brazil, and I film where life happens: in the kitchen, the laundry room, the park.',
+ q2:'What kind of videos do you make?', a2:'Real routines: beauty, baby and kids, home and fashion. The way I’d tell a friend.',
+ q3:'Do you edit too?', a3:'Script, filming and editing, all done by me. Your brand gets a ready-to-use video.',
+ q4:'With a little one at home, do you have time?', a4:'I do. My best filming slot is called nap time.',
+ cta1:'See my videos ↓', cta2:'Message me on WhatsApp',
+ s1:'brands I’ve created for', s2n:'2.5K', s2:'people reached in 30 days', s3:'comments in 30 days',
+ mq:'Skincare ✦ Hair ✦ Nails ✦ Mom life ✦ Home ✦ Fashion ✦ Travel ✦ Real life ✦',
+ t2:'8:30 am · Coffee and unboxing', h_brands:'Brands I’ve created for', scenes:'and a few scenes from those videos ↓', scene_alt:'Scene from the video for ',
+ t3:'10:00 am · Fresh out today', h_videos:'My videos, by category', p_videos:'Hit play right here. Each one was scripted, filmed and edited by me. Videos are in Brazilian Portuguese.', swipe:'swipe sideways →', cats:'Categories', vid_aria:'Video for ',
+ t_photo:'12:00 pm · Photo break', h_photo:'Lifestyle photos', p_photo:'Besides videos, I also deliver photos of the product in real life, ready for websites, e-commerce and social media. Tap or click to enlarge.', close:'Close ✕', photo_alt:'Lifestyle photo for ',
+ t4:'2:00 pm · Nap time (and editing time)', h_anat:'Anatomy of one of my videos', p_anat:'Omo (laundry detergent): a day out, lots of mud and a day worth keeping. 40 seconds.', watch:'now watch the whole thing ↓', full_aria:'Full video for Omo',
+ tl:['Hook','Story','Problem','Product','Closing'],
+ t5:'4:00 pm · The schedule', h_how:'How it works',
+ st1:'Brief and product', st1s:'You tell me the goal and send me the product.',
+ st2:'Script within 3 business days', st2s:'You approve it before I film.',
+ st3:'Filming and editing', st3s:'I film and edit it myself, in my real routine.',
+ st4:'Delivery within 7 business days', st4s:'One round of revisions included.',
+ h_get:'What you get', get1:'Edited vertical video', get2:'Versions with and without captions', get3:'Ready for social and ads',
+ ex1:'<b>Add-ons:</b> hook variations, photos and raw footage.', ex2:'<b>Usage rights:</b> organic use on the brand’s social channels included. Paid ads for 30, 60 or 90 days.', ex3:'<b>Rates:</b> on request, tailored to each brand.',
+ t6:'5:00 pm · Build your request', h_build:'Build your request', p_build:'Pick what you need and send it to me on WhatsApp. I’ll reply with a proposal and rates.',
+ h_sum:'Your request', send:'Send on WhatsApp',
+ steps:[['1. What do you need?',['UGC video','Reels on my profile','Stories','Unboxing and review','Lifestyle photos','Content from my US trip']],['2. How many videos?',['1','2','3','4 or more']],['3. Any add-ons?',['Hook variations','Product photos','Raw footage']],['4. Paid ads usage',['No paid ads','30 days','60 days','90 days']]],
+ sum:['Formats','Videos','Add-ons','Paid ads'], tbd:'To be defined', none:'None',
+ msg:(f,q,e,a)=>'Hi Karol! I saw your portfolio and put together a request:\n• Formats: '+f+'\n• Videos: '+q+'\n• Add-ons: '+e+'\n• Paid ads usage: '+a+'\nCould you send me a proposal?',
+ t7:'6:00 pm · Checking the numbers', h_nums:'Numbers, no filter', big_p:'people saw my content in 30 days, twice my follower count.', big_note:'and lots of them talk to me in the comments',
+ n1:'5.7K', n1s:'reel views', n2s:'comments', n3:'1.2K', n3s:'likes', n4:'1,234', n4s:'Instagram followers',
+ h_aud:'Who follows me', r1:'Women', r1v:'69.8%', r2:'Ages 25 to 44', r2v:'75.6%', r3:'Brazil', r3v:'95.7%', r4:'Top cities', src:'Instagram · Oct 30 to Nov 29, 2026',
+ t8:'8:00 pm · Packing the suitcase', h_trip:'Next stop: the United States, with my son', p_trip:'From January 23 to February 18, 2027. Three destinations, a mom’s suitcase and real content: what to pack, what to use and what’s worth it.',
+ dests:[['Jan 23 to Feb 1','New York','Winter, coffee shops and walking routes',['Skincare for the cold','Hair that survives a beanie','Winter outfits and accessories']],['Feb 1 to Feb 13','Orlando','All-day theme parks',['My son’s park backpack','Park-dirty clothes and laundry on the road','Sun care']],['Feb 13 to Feb 18','Miami Beach','Beach and slower days',['After-sun and hydration','Post-beach hair','Vacation nails and accessories']]],
+ h_bag:'Want your product in my suitcase?', p_bag:'Brand spots open until January 18, 2027.', talk:'Let’s talk',
+ t9:'10:00 pm · Good night', h_end:'Shall we create together?', p_end:'Tell me about your product and we’ll find the best format.',
+ mail:'Send an email', mail_subj:'UGC partnership', mail_label:'Karol’s email', copy:'Copy email', copied:'Copied ✓', selected:'Selected',
+ place:'São José · Santa Catarina · Brazil', top:'Back to top ↑',
+ wa_hi:'Hi Karol! I saw your portfolio and would like to talk about a partnership.', wa_trip:'Hi Karol! I’d like to talk about your US trip.',
+ groups:['Beauty','Home and mom life','Fashion and accessories','Wellness'], tabs:['Beauty','Home and mom life','Fashion','Wellness'],
+ lines:{foreverliss:'Postpartum: my hair came back',risque:'At-home nails with Diamond Gel',simple:'At the #SimpleMeEscolhe event',creamy:'My skincare routine',omo:'Clothes get washed. This day stays.',pampers:'I had to show you this',nano4you:'Cleaning the air fryer and oven',downy:'Bed sheet changing day',insider:'Black Insider',ysy:'Beach day with gold-plated jewelry',forja:'Mom workout at home'},
+ anat:[['0s','the hook is real life, not the product','Opening: we discovered a new place today'],['5s to 25s','the story: a day out, nature and my son in the water','My son and me on our day out'],['27s','the problem shows up on its own: the day’s aftermath','The day’s aftermath: muddy clothes'],['30s','the product comes in as the solution ✓','Omo in the washing machine'],['35s','“clothes get washed. this day stays.”','Clean clothes being folded']]
+}};
+const WA='https://wa.me/5548991577774?text=';
 const CHECK='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2F5F7D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>';
-const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
-
-// logos
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const logos=[['Pampers','pampers','50px','#FFFFFF'],['Downy','downy','50px','#222C49'],['Omo','omo','44px','#FFFFFF'],['Simple Organic','simple','22px','#FFFFFF'],['Selunia','selunia','52px','#FFFFFF'],['Creamy','creamy','38px','#FFFFFF'],['Risqué','risque','26px','#FFFFFF'],['Goold','goold','54px','#FFFFFF'],['Forever Liss','foreverliss','44px','#CB4B58'],['Insider','insider','18px','#050505'],['YSY Acessórios','ysy','40px','#0C2752'],['Forja','forja','22px','#0F1217'],['Nano4you','nano4you','30px','#151719']];
 const giros=['-2deg','1.5deg','0deg','2deg','-1deg','0deg'];
+const polas=[['Downy','downy','-2deg'],['Omo','omo','2deg'],['Insider','insider','1.5deg'],['Forja','forja','-1.5deg']];
+const grupos=[['cat-beleza',[['Forever Liss','foreverliss'],['Risqué','risque'],['Simple Organic','simple'],['Creamy','creamy']]],['cat-mae',[['Omo','omo'],['Pampers','pampers'],['Nano4you','nano4you'],['Downy','downy']]],['cat-moda',[['Insider','insider'],['YSY Acessórios','ysy']]],['cat-bem',[['Forja','forja']]]];
+const fotos=[['simple-organic-2','Simple Organic'],['nano4you-espumagic','Nano4you'],['selunia-base','Selunia'],['downy','Downy'],['nano4you-duo-2','Nano4you'],['selunia-lip','Selunia'],['simple-organic-1','Simple Organic'],['nano4you-duo-1','Nano4you']];
+const tapes=['-5deg','4deg','-3deg','5deg','-4deg'];
+const st={fmt:[0],qtd:0,ext:[],ads:0};
+const keys=['fmt','qtd','ext','ads'];
+let L='pt';
+
 document.getElementById('logos').innerHTML=logos.map(([n,f,h,bg],i)=>`<div class="logo" style="background:${bg};transform:rotate(${giros[i%6]})"><img src="assets/l/${f}.png" alt="${esc(n)}" style="max-height:${h}"></div>`).join('');
 
-// videos
-const grupos=[
- ['cat-beleza','Beleza',[['Forever Liss','Pós-parto: o meu cabelo voltou','foreverliss'],['Risqué','Unhas em casa com Diamond Gel','risque'],['Simple Organic','No evento #SimpleMeEscolhe','simple'],['Creamy','Minha rotina de skincare','creamy']]],
- ['cat-mae','Casa e rotina de mãe',[['Omo','A roupa a gente lava. Esse dia fica.','omo'],['Pampers','Eu precisava te mostrar isso','pampers'],['Nano4you','Limpeza da air fryer e do forno','nano4you'],['Downy','Dia de trocar a roupa de cama','downy']]],
- ['cat-moda','Moda e acessórios',[['Insider','Black Insider','insider'],['YSY Acessórios','Dia de praia com semijoias','ysy']]],
- ['cat-bem','Bem-estar',[['Forja','Treino de mãe em casa','forja']]]
-];
-document.getElementById('grupos').innerHTML=grupos.map(([id,t,itens])=>`<div class="grp" id="${id}"><h3>${t}</h3><div class="scroll">${itens.map(([m,l,f])=>`<div class="card"><video controls preload="none" poster="assets/c/${f}.jpg" aria-label="Vídeo para ${esc(m)}"><source src="assets/v/${f}.mp4" type="video/mp4"></video><b>${esc(m)}</b><span>${esc(l)}</span></div>`).join('')}</div></div>`).join('');
-
-// anatomy
-const anat=[['0s','o gancho é a vida real, não o produto','-5deg'],['5s a 25s','a história: passeio, natureza e meu filho na água','4deg'],['27s','o problema aparece sozinho: o saldo do dia','-3deg'],['30s','o produto entra como solução ✓','5deg'],['35s','“a roupa a gente lava. esse dia fica.”','-4deg']];
-const alts=['Abertura: conhecemos um lugar novo hoje','Eu e meu filho no passeio','O saldo do dia: roupa suja de lama','Omo na máquina de lavar','Roupa limpa sendo dobrada'];
-document.getElementById('frames').innerHTML=anat.map(([t,n,g],i)=>`<div class="fr"><div class="tape" style="transform:rotate(${g})"></div><img src="assets/a/${i+1}.jpg" alt="${alts[i]}"><span class="tempo">${t}</span><p class="note">${n}</p></div>`).join('');
-
-// trip
-const dests=[['23/01 a 01/02','Nova York','Inverno, cafés e roteiros a pé',['Skincare para o frio','Cabelo que sobrevive ao gorro','Looks e acessórios de inverno']],['01/02 a 13/02','Orlando','Parques do dia inteiro',['A mochila do meu filho para o parque','Roupa suja de parque e lavanderia na viagem','Cuidados com o sol']],['13/02 a 18/02','Miami Beach','Praia e dias mais leves',['Pós-sol e hidratação','Cabelo depois da praia','Unhas e acessórios de férias']]];
-document.getElementById('dests').innerHTML=dests.map(([d,c,s,ids])=>`<div class="dest"><div class="stripes"></div><div class="in"><span class="chip">${d}</span><h3>${c}</h3><p style="font-size:14px;margin-bottom:10px">${s}</p>${ids.map(i=>`<div class="chk" style="margin-top:6px">${CHECK}${i}</div>`).join('')}</div></div>`).join('');
-
-// only one video plays at a time
-document.addEventListener('play',e=>{document.querySelectorAll('video').forEach(v=>{if(v!==e.target)v.pause()})},true);
-
-// order builder
-const st={fmt:['Vídeo UGC'],qtd:'1',ext:[],ads:'Não vou anunciar'};
-const passos=[['fmt','1. O que você precisa?',['Vídeo UGC','Reels no meu perfil','Stories','Unboxing e review','Fotos lifestyle','Conteúdo da viagem aos EUA'],true],['qtd','2. Quantos vídeos?',['1','2','3','4 ou mais'],false],['ext','3. Algum extra?',['Variações de gancho','Fotos do produto','Arquivos brutos'],true],['ads','4. Uso em anúncios',['Não vou anunciar','30 dias','60 dias','90 dias'],false]];
 function render(){
-  document.getElementById('passos').innerHTML=passos.map(([k,t,ops,multi])=>`<div class="step"><b>${t}</b><div class="opts">${ops.map(o=>{const on=multi?st[k].includes(o):st[k]===o;return `<button type="button" class="opt" data-k="${k}" data-v="${esc(o)}" aria-pressed="${on}">${o}</button>`}).join('')}</div></div>`).join('');
-  const fmt=st.fmt.length?st.fmt.join(', '):'A definir', ext=st.ext.length?st.ext.join(', '):'Nenhum';
-  document.getElementById('resumo').innerHTML=[['Formatos',fmt],['Vídeos',st.qtd],['Extras',ext],['Anúncios',st.ads]].map(([k,v])=>`<div class="row"><span>${k}</span><b>${esc(v)}</b></div>`).join('');
-  const msg='Oi Karol! Vi seu portfólio e montei um pedido:\n• Formatos: '+fmt+'\n• Vídeos: '+st.qtd+'\n• Extras: '+ext+'\n• Uso em anúncios: '+st.ads+'\nPode me mandar uma proposta?';
-  document.getElementById('enviar').href='https://wa.me/5548991577774?text='+encodeURIComponent(msg);
+  const t=T[L];
+  document.documentElement.lang=L==='pt'?'pt-BR':'en';
+  document.title=t.title;
+  document.querySelectorAll('[data-t]').forEach(el=>{el.innerHTML=t[el.dataset.t]});
+  document.querySelectorAll('[data-check]').forEach(el=>{el.innerHTML=CHECK+t[el.dataset.check]});
+  document.querySelectorAll('[data-wa]').forEach(el=>{el.href=WA+encodeURIComponent(t[el.dataset.wa])});
+  document.getElementById('mailto').href='mailto:karol.parceriasugc@gmail.com?subject='+encodeURIComponent(t.mail_subj);
+  document.getElementById('copiar').textContent=t.copy;
+  document.getElementById('fullvid').setAttribute('aria-label',t.full_aria);
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===L));
+  document.getElementById('polas').innerHTML=polas.map(([n,f,r])=>`<div class="pola" style="transform:rotate(${r})"><div class="tape"></div><img src="assets/p/${f}.jpg" alt="${esc(t.scene_alt+n)}"><div class="cap">${n}</div></div>`).join('');
+  const tabs=document.getElementById('tabs'); tabs.setAttribute('aria-label',t.cats);
+  tabs.innerHTML=grupos.map(([id],i)=>`<a class="btn" href="#${id}">${t.tabs[i]}</a>`).join('');
+  document.getElementById('grupos').innerHTML=grupos.map(([id,itens],gi)=>`<div class="grp" id="${id}"><h3>${t.groups[gi]}</h3><div class="scroll">${itens.map(([m,f])=>`<div class="card"><video controls preload="none" poster="assets/c/${f}.jpg" aria-label="${esc(t.vid_aria+m)}"><source src="assets/v/${f}.mp4" type="video/mp4"></video><b>${esc(m)}</b><span>${esc(t.lines[f])}</span></div>`).join('')}</div></div>`).join('');
+  document.getElementById('frames').innerHTML=t.anat.map(([tm,n,alt],i)=>`<div class="fr"><div class="tape" style="transform:rotate(${tapes[i]})"></div><img src="assets/a/${i+1}.jpg" alt="${esc(alt)}"><span class="tempo">${tm}</span><p class="note">${n}</p></div>`).join('');
+  document.getElementById('timeline').innerHTML=['0s','5s','27s','30s','35s'].map((s,i)=>`<div>${s}<br>${t.tl[i]}</div>`).join('');
+  document.getElementById('dests').innerHTML=t.dests.map(([d,c,s,ids])=>`<div class="dest"><div class="stripes"></div><div class="in"><span class="chip">${d}</span><h3>${c}</h3><p style="font-size:14px;margin-bottom:10px">${s}</p>${ids.map(i=>`<div class="chk" style="margin-top:6px">${CHECK}${i}</div>`).join('')}</div></div>`).join('');
+  document.getElementById('photos').innerHTML=fotos.map(([f,b])=>`<button type="button" class="ph-item" data-src="assets/f/${f}.jpg" data-alt="${esc(t.photo_alt+b)}"><img loading="lazy" src="assets/f/${f}.jpg" alt="${esc(t.photo_alt+b)}"><span class="ph-tag">${b}</span></button>`).join('');
+  renderBuilder();
+}
+function renderBuilder(){
+  const t=T[L];
+  document.getElementById('passos').innerHTML=t.steps.map(([title,ops],si)=>{const k=keys[si],multi=Array.isArray(st[k]);return `<div class="step"><b>${title}</b><div class="opts">${ops.map((o,oi)=>{const on=multi?st[k].includes(oi):st[k]===oi;return `<button type="button" class="opt" data-k="${k}" data-i="${oi}" aria-pressed="${on}">${o}</button>`}).join('')}</div></div>`}).join('');
+  const lab=si=>t.steps[si][1];
+  const fmt=st.fmt.length?st.fmt.slice().sort((a,b)=>a-b).map(i=>lab(0)[i]).join(', '):t.tbd;
+  const qtd=lab(1)[st.qtd];
+  const ext=st.ext.length?st.ext.slice().sort((a,b)=>a-b).map(i=>lab(2)[i]).join(', '):t.none;
+  const ads=lab(3)[st.ads];
+  document.getElementById('resumo').innerHTML=[fmt,qtd,ext,ads].map((v,i)=>`<div class="row"><span>${t.sum[i]}</span><b>${esc(v)}</b></div>`).join('');
+  document.getElementById('enviar').href=WA+encodeURIComponent(t.msg(fmt,qtd,ext,ads));
 }
 document.getElementById('passos').addEventListener('click',e=>{
   const b=e.target.closest('.opt'); if(!b) return;
-  const k=b.dataset.k, v=b.dataset.v, multi=Array.isArray(st[k]);
-  if(multi) st[k]=st[k].includes(v)?st[k].filter(x=>x!==v):st[k].concat(v); else st[k]=v;
+  const k=b.dataset.k, i=+b.dataset.i;
+  if(Array.isArray(st[k])) st[k]=st[k].includes(i)?st[k].filter(x=>x!==i):st[k].concat(i); else st[k]=i;
+  renderBuilder();
+});
+document.querySelector('.lang').addEventListener('click',e=>{
+  const b=e.target.closest('button[data-lang]'); if(!b||b.dataset.lang===L) return;
+  document.querySelectorAll('video').forEach(v=>v.pause());
+  L=b.dataset.lang; try{localStorage.setItem('lang',L)}catch(_){}
+  const u=new URL(location.href); u.searchParams.set('lang',L==='pt'?'pt':'en'); history.replaceState(null,'',u);
   render();
 });
-render();
-
-// copy e-mail
+const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg');
+document.getElementById('photos').addEventListener('click',e=>{const b=e.target.closest('.ph-item');if(!b)return;lbimg.src=b.dataset.src;lbimg.alt=b.dataset.alt;lb.classList.add('on');document.getElementById('lbclose').focus()});
+function closeLb(){lb.classList.remove('on');lbimg.removeAttribute('src')}
+document.getElementById('lbclose').addEventListener('click',closeLb);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lb.classList.contains('on'))closeLb()});
+document.addEventListener('play',e=>{document.querySelectorAll('video').forEach(v=>{if(v!==e.target)v.pause()})},true);
 document.getElementById('copiar').addEventListener('click',async e=>{
   const inp=document.getElementById('email'); let ok=false;
   try{await navigator.clipboard.writeText(inp.value);ok=true}catch(_){}
   if(!ok){try{inp.focus();inp.select();inp.setSelectionRange(0,99);ok=document.execCommand('copy')}catch(_){}}
-  e.target.textContent=ok?'Copiado ✓':'Selecionado';
+  e.target.textContent=ok?T[L].copied:T[L].selected;
 });
+(function(){
+  const q=new URLSearchParams(location.search).get('lang');
+  let saved=null; try{saved=localStorage.getItem('lang')}catch(_){}
+  if(q==='en'||q==='pt') L=q; else if(saved==='en'||saved==='pt') L=saved; else L=(navigator.language||'pt').toLowerCase().startsWith('pt')?'pt':'en';
+  render();
+})();
 </script>
 </body>
 </html>
