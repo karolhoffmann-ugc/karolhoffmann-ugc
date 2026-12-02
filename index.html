@@ -142,7 +142,6 @@ header{border-bottom:1px solid #EADFC8}
   section{padding:72px 0}
   .only-mobile{display:none}
   .hero-grid{grid-template-columns:1.1fr .9fr;align-items:start;gap:56px}
-  .hero-side{position:sticky;top:24px}
   .stats{grid-template-columns:1fr;gap:10px}
   .stat{padding:20px}
   .stat b{font-size:38px}
@@ -177,6 +176,25 @@ header{border-bottom:1px solid #EADFC8}
 .lb img{max-width:100%;max-height:88vh;border-radius:12px}
 .lb button{position:absolute;top:14px;right:14px;min-height:44px;padding:0 16px;border-radius:999px;border:0;background:var(--cream);color:var(--brown);font:700 14px/1 'DM Sans',sans-serif;cursor:pointer}
 @media (min-width:860px){.photos{column-count:4;column-gap:18px}.ph-item{margin-bottom:18px}}
+.hero{padding-top:28px}
+.hero-grid{grid-template-areas:"chip" "photos" "text" "stats";row-gap:18px}
+.h-chip{grid-area:chip;margin-bottom:0}.h-photos{grid-area:photos}.h-text{grid-area:text}.h-stats{grid-area:stats}
+.collage{position:relative;width:100%;max-width:440px;aspect-ratio:10/7.4;margin:0 auto}
+.ph{position:absolute;margin:0;background:#fff;padding:7px 7px 30px;border-radius:6px;box-shadow:0 8px 22px rgba(90,62,43,.22)}
+.ph img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px}
+.ph1{width:48%;left:26%;top:0;transform:rotate(-2deg);z-index:3}
+.ph2{width:38%;left:0;top:12%;transform:rotate(-7deg);z-index:2}
+.ph3{width:38%;right:0;top:15%;transform:rotate(6deg);z-index:2}
+.ph1 .tape{top:-9px;left:50%;margin-left:-32px;transform:rotate(-4deg)}
+.ph figcaption{position:absolute;left:0;right:0;bottom:3px;text-align:center;font:600 22px/1 'Caveat',cursive;color:var(--brown)}
+.hero h1{margin-top:4px}
+@media (min-width:860px){
+  .hero{padding-top:48px}
+  .hero-grid{grid-template-areas:"chip photos" "text photos" "text stats";grid-template-rows:auto auto 1fr;row-gap:20px}
+  .h-photos{align-self:start}
+  .collage{max-width:none}
+  .h-stats{align-self:start}
+}
 .two{display:grid;gap:44px}
 .hdr-right{display:flex;align-items:center;gap:10px}
 .lang{display:flex;border:2px solid var(--brown);border-radius:999px;overflow:hidden}
@@ -200,9 +218,16 @@ header{border-bottom:1px solid #EADFC8}
   </div>
 </div></header>
 
-<section><div class="wrap hero-grid">
-  <div>
-    <div class="t" data-t="t1"></div>
+<section class="hero"><div class="wrap hero-grid">
+  <div class="t h-chip" data-t="t1"></div>
+  <div class="h-photos">
+    <div class="collage">
+      <figure class="ph ph2"><img src="assets/h/2.jpg" alt="" ></figure>
+      <figure class="ph ph3"><img src="assets/h/3.jpg" alt=""></figure>
+      <figure class="ph ph1"><div class="tape"></div><img src="assets/h/1.jpg" data-alt="hero_alt" alt=""><figcaption data-t="hi"></figcaption></figure>
+    </div>
+  </div>
+  <div class="h-text">
     <h1 data-t="h1"></h1>
     <div class="chat">
       <div class="bub m" data-t="q1"></div>
@@ -219,7 +244,7 @@ header{border-bottom:1px solid #EADFC8}
       <a class="btn wa" data-wa="wa_hi" target="_blank" rel="noopener" href="#" data-t="cta2"></a>
     </div>
   </div>
-  <div class="hero-side stats">
+  <div class="h-stats stats">
     <div class="stat"><b>13</b><span data-t="s1"></span></div>
     <div class="stat"><b data-t="s2n"></b><span data-t="s2"></span></div>
     <div class="stat"><b>241</b><span data-t="s3"></span></div>
@@ -372,7 +397,7 @@ const T={
 pt:{
  title:'Karol Hoffmann · Criadora UGC',
  brand_sub:'Criadora UGC · São José, SC', contato:'Contato',
- t1:'7h00 · Bom dia', h1:'Gravado entre uma soneca e outra.',
+ t1:'7h00 · Bom dia', hi:'oi, sou eu!', hero_alt:'Karol Hoffmann sorrindo com um produto', h1:'Gravado entre uma soneca e outra.',
  q1:'Quem é a Karol?', a1:'Mãe, criadora UGC e editora dos meus próprios vídeos. Moro em São José, SC, e gravo onde a vida acontece: na cozinha, na lavanderia, no parque.',
  q2:'E que vídeos você faz?', a2:'Rotina real: beleza, infantil, casa e moda. Do jeito que eu contaria para uma amiga.',
  q3:'Você edita também?', a3:'Roteiro, gravação e edição, tudo comigo. Sua marca recebe o vídeo pronto para usar.',
@@ -414,7 +439,7 @@ pt:{
 en:{
  title:'Karol Hoffmann · UGC Creator',
  brand_sub:'UGC Creator · São José, Brazil', contato:'Contact',
- t1:'7:00 am · Good morning', h1:'Filmed between one nap and the next.',
+ t1:'7:00 am · Good morning', hi:'hi, it’s me!', hero_alt:'Karol Hoffmann smiling with a product', h1:'Filmed between one nap and the next.',
  q1:'Who is Karol?', a1:'A mom, UGC creator and editor of my own videos. I live in São José, Brazil, and I film where life happens: in the kitchen, the laundry room, the park.',
  q2:'What kind of videos do you make?', a2:'Real routines: beauty, baby and kids, home and fashion. The way I’d tell a friend.',
  q3:'Do you edit too?', a3:'Script, filming and editing, all done by me. Your brand gets a ready-to-use video.',
@@ -473,6 +498,7 @@ function render(){
   document.documentElement.lang=L==='pt'?'pt-BR':'en';
   document.title=t.title;
   document.querySelectorAll('[data-t]').forEach(el=>{el.innerHTML=t[el.dataset.t]});
+  document.querySelectorAll('[data-alt]').forEach(el=>{el.alt=t[el.dataset.alt]});
   document.querySelectorAll('[data-check]').forEach(el=>{el.innerHTML=CHECK+t[el.dataset.check]});
   document.querySelectorAll('[data-wa]').forEach(el=>{el.href=WA+encodeURIComponent(t[el.dataset.wa])});
   document.getElementById('mailto').href='mailto:karol.parceriasugc@gmail.com?subject='+encodeURIComponent(t.mail_subj);
